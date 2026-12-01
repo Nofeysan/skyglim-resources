@@ -1166,6 +1166,7 @@
 
     "common.range": "\uf102\uE010 範囲 : ",
     "common.effect": "\uf102\uE010 効果 : ",
+    "common.effect.2": "\uf105\uf103\uf101",
     "common.max_stack": "\uf102\uE010 最大スタック数 : ",
 
     "shop.item.value": "\uf102ℰ 価格",
@@ -2459,6 +2460,7 @@
     "spawnerbreaker.lore.2": "スポナーを壊すか、敵を倒すか。",
 
     "effect.minecraft.hero_of_the_village": "§5◆ 魔法攻撃力上昇",
+    "effect.minecraft.unluck": "§5◆ 魔力回復量上昇",
     "effect.minecraft.regeneration": "§d◆ 自然治癒力上昇",
 
     "token.1.name": "討伐証明書・アースシェイカー",
