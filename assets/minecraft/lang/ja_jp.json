@@ -861,7 +861,8 @@
     "quest.7.shard.2.lore.1": "被ダメージ -10%%, HP自然回復量 +3 (重複不可)",
     "quest.7.shard.2.lore.2": "セシル製・なんか強くなる輝石！",
 
-    "ending.book.1": "",
+    "ending.replay.book.name": "エンディングリプレイ本",
+    "ending.book.name": "あとがき",
 
     "ending.book.normal": "\ue010 ノーマルエンドを見る",
     "ending.book.happy": "\ue010 ハッピーエンドを見る",
