@@ -1006,6 +1006,16 @@
     "stage.shard.lore.3": "に置くことで効果を発揮する。",
     "stage.absorption.name": "緩衝体力について",
     "stage.absorption.lore": "体力とは別に、使い捨ての緩衝体力がある。\n保有上限は最大体力の25%%。",
+    "stage.fishing.name": "釣りについて",
+    "stage.fishing.lore": "釣りをすると、魚やクラフトに使える素材が釣れる。\nまた、低確率で水の色ごとに異なる貴重品が釣れる。",
+
+    "item.player_tp.name": "不思議なチケット",
+    "item.player_tp.lore.1": "他プレイヤーのところにtpできる券。",
+    "item.player_tp.lore.2": "悪用は厳禁ですよ！",
+    "item.player_tp.line.1": "-\uf201-",
+    "item.player_tp.line.2": "-\uf201-\uf201-\uf201-\uf201-\uf201-\uf201-\uf201-\uf201-\uf201-\uf201-\uf201-",
+    "item.player_tp.top": "tp先を選択",
+    "item.player_tp.noplayer": "\ue010 おっと！このワールドには一人しかいないみたいだ！",
 
     "tp.open": "\ue010 新たなテレポーターが解放されました",
     "sub.tp.open": "\ue010 中間テレポーターが解放されました",
