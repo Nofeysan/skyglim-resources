@@ -1008,6 +1008,8 @@
     "stage.absorption.lore": "体力とは別に、使い捨ての緩衝体力がある。\n保有上限は最大体力の25%%。",
     "stage.fishing.name": "釣りについて",
     "stage.fishing.lore": "釣りをすると、魚やクラフトに使える素材が釣れる。\nまた、低確率で水の色ごとに異なる貴重品が釣れる。",
+    "stage.cant_regen.name": "回復阻害について",
+    "stage.cant_regen.lore": "回復阻害中は、体力・魔力の自然回復やアイテムによる体力の回復ができなくなる。",
 
     "item.player_tp.name": "不思議なチケット",
     "item.player_tp.lore.1": "他プレイヤーのところにtpできる券。",
@@ -1508,6 +1510,9 @@
     "shop.item.other.food.chicken.name": "焼き鳥",
     "shop.item.other.food.chicken.lore.1": "カリカリに仕上げました。",
     "shop.item.other.food.chicken.lore.2": "いっぱい食べてね。",
+    "shop.item.other.food.steak.name": "ポケットステーキ",
+    "shop.item.other.food.steak.lore.1": "小さいのにお腹いっぱいになれる！",
+    "shop.item.other.food.steak.lore.2": "長い旅のお供にはぜひ！",
     "shop.item.other.food.heart_berry.name": "ハートベリー",
     "shop.item.other.food.heart_berry.lore.1": "食べると元気が出ます。",
     "shop.item.other.food.heart_berry.lore.2": "体力の回復量はおまけ程度。",
@@ -3197,6 +3202,8 @@
     "effect.minecraft.hero_of_the_village": "§5◆ 魔法攻撃力上昇",
     "effect.minecraft.unluck": "§5◆ 魔力回復量上昇",
     "effect.minecraft.regeneration": "§d◆ 自然治癒力上昇",
+    "effect.minecraft.bad_omen": "§c◆ 回復阻害",
+    "effect.regen.fail": "\ue010 回復阻害により回復できなかった！",
 
     "token.1.name": "討伐証明書・アースシェイカー",
     "token.2.name": "討伐証明書・根源ノ守人",
