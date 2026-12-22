@@ -2680,7 +2680,7 @@
     "book.ingredients.2.recipe.2.3": "\uf105\uf103§7\ue012§2\ue012§7\ue012\n",
     "book.ingredients.2.recipe.2.4": "\uf105\uf103§6\ue012§7\ue012§5\ue012\n\n",
     "book.ingredients.2.recipe.2.5": "§c\ue012§7\uf101\ue010\uf101§0火のクリスタル x1\n",
-    "book.ingredients.2.recipe.2.6": "§3\ue012§7\uf101\ue010\uf101§0水のクリスタル x1\n",
+    "book.ingredients.2.recipe.2.6": "§3\ue012§7\uf101\ue010\uf101§0氷のクリスタル x1\n",
     "book.ingredients.2.recipe.2.7": "§2\ue012§7\uf101\ue010\uf101§0風のクリスタル x1\n",
     "book.ingredients.2.recipe.2.8": "§6\ue012§7\uf101\ue010\uf101§0光のクリスタル x1\n",
     "book.ingredients.2.recipe.2.9": "§5\ue012§7\uf101\ue010\uf101§0闇のクリスタル x1\n",
@@ -2689,7 +2689,7 @@
     "book.ingredients.2.recipe.3.3": "\uf105\uf103§7\ue012§2\ue012§7\ue012\n",
     "book.ingredients.2.recipe.3.4": "\uf105\uf103§6\ue012§7\ue012§5\ue012\n\n",
     "book.ingredients.2.recipe.3.5": "§c\ue012§7\uf101\ue010\uf101§0純粋な火のｸﾘｽﾀﾙ x1\n",
-    "book.ingredients.2.recipe.3.6": "§3\ue012§7\uf101\ue010\uf101§0純粋な水のｸﾘｽﾀﾙ x1\n",
+    "book.ingredients.2.recipe.3.6": "§3\ue012§7\uf101\ue010\uf101§0純粋な氷のｸﾘｽﾀﾙ x1\n",
     "book.ingredients.2.recipe.3.7": "§2\ue012§7\uf101\ue010\uf101§0純粋な風のｸﾘｽﾀﾙ x1\n",
     "book.ingredients.2.recipe.3.8": "§6\ue012§7\uf101\ue010\uf101§0純粋な光のｸﾘｽﾀﾙ x1\n",
     "book.ingredients.2.recipe.3.9": "§5\ue012§7\uf101\ue010\uf101§0純粋な闇のｸﾘｽﾀﾙ x1\n",
@@ -3083,7 +3083,7 @@
     "magic.fire.2.name": "麗金花の杖",
     "magic.fire.2.magic": "スパーク",
     "magic.fire.2.description": "\uf102ラピスを一つ消費し",
-    "magic.fire.2.description.2": "\uf102爆発地点の小範囲の敵ににダメージを与える。",
+    "magic.fire.2.description.2": "\uf102爆発地点の小範囲の敵にダメージを与える。",
     "magic.fire.2.lore.1": "触媒の魔力を引き出す特殊な杖。",
     "magic.fire.2.lore.2": "わーきれい。",
 
@@ -3197,7 +3197,8 @@
 
     "magic.rest.1.name": "休息地の知恵",
     "magic.rest.1.magic": "キャンプ",
-    "magic.rest.1.description": "\uf102回復速度が上昇するエリアを召喚する。",
+    "magic.rest.1.description": "\uf102回復速度が上昇・デバフ耐性を与える",
+    "magic.rest.2.description": "\uf102エリアを召喚する。",
     "magic.rest.1.lore.1": "たまにはゆっくり休むことも大事。",
     "magic.rest.1.lore.2": "戦闘中でもいつでもここにきてね。",
 
@@ -3212,6 +3213,12 @@
     "magic.star.1.description": "\uf102一番近くの敵とその周囲にダメージを与える。",
     "magic.star.1.lore.1": "星光はここに覚醒する。",
     "magic.star.1.lore.2": "星々の輝きを見ましょう？",
+
+    "magic.resistance.1.name": "純白の加護",
+    "magic.resistance.1.magic": "レジスト",
+    "magic.resistance.1.description": "\uf102§65§r秒間一部デバフを無効化する。",
+    "magic.resistance.1.lore.1": "魔力を厚く身にまとうことによって",
+    "magic.resistance.1.lore.2": "デバフを防ぐことができる。",
 
     "enchantment.minecraft.efficiency": "\uf103§6+ 採掘速度強化",
 
@@ -3230,6 +3237,7 @@
     "effect.minecraft.regeneration": "§d◆ 自然治癒力上昇",
     "effect.minecraft.bad_omen": "§c◆ 回復阻害",
     "effect.regen.fail": "\ue010 回復阻害により回復できなかった！",
+    "effect.minecraft.fire_resistance": "§e◆ デバフ耐性",
 
     "token.1.name": "討伐証明書・アースシェイカー",
     "token.2.name": "討伐証明書・根源ノ守人",
